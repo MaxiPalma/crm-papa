@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contactos</title>
+</head>
+<body>
+  <h1>Contactos</h1>
+
+  <form id="form-contacto">
+    <h2>Nuevo contacto</h2>
+
+    <p>
+      <label for="nombre">Nombre *</label><br>
+      <input type="text" id="nombre" required>
+    </p>
+
+    <p>
+      <label for="telefono">Teléfono</label><br>
+      <input type="tel" id="telefono">
+    </p>
+
+    <p>
+      <label for="mail">Mail</label><br>
+      <input type="email" id="mail">
+    </p>
+
+    <button type="submit">Guardar contacto</button>
+  </form>
+    <h2>Mis contactos</h2>
+  <ul id="lista-contactos"></ul>
+
+   <form id="form-reunion">
+    <h2>Nueva reunión</h2>
+
+    <p>
+      <label for="tema">Tema *</label><br>
+      <input type="text" id="tema" required>
+    </p>
+
+    <p>
+      <label for="con-quien">Con quién *</label><br>
+      <select id="con-quien" multiple required></select>
+    </p>
+
+    <p>
+      <label for="fecha">Fecha</label><br>
+      <input type="date" id="fecha">
+    </p>
+
+    <p>
+      <label for="hora">Hora</label><br>
+      <input type="time" id="hora">
+    </p>
+
+    <p>
+      <label for="lugar">Lugar</label><br>
+      <input type="text" id="lugar">
+    </p>
+
+    <p>
+      <label for="notas">Notas</label><br>
+      <textarea id="notas" rows="4"></textarea>
+    </p>
+
+    <button type="submit">Guardar reunión</button>
+  </form>  
+    
+  <h2>Mis reuniones</h2>
+  <ul id="lista-reuniones"></ul>
+  
+  <script src="app.js"></script>
+</body>
+</html>
