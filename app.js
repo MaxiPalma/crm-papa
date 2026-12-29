@@ -11,7 +11,11 @@ localStorage.setItem("contactos", JSON.stringify(contactos));
 
 function mostrarContacto(contacto) {
   const item = document.createElement("li");
-  item.textContent = [contacto.nombre, contacto.telefono, contacto.mail].filter(Boolean).join(" · ");
+  item.textContent = [
+    "Nombre: " + contacto.nombre,
+    contacto.telefono && "Teléfono: " + contacto.telefono,
+    contacto.mail && "Mail: " + contacto.mail
+  ].filter(Boolean).join("\n");
   lista.appendChild(item);
 
   const opcion = document.createElement("option");
