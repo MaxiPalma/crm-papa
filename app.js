@@ -61,7 +61,14 @@ function mostrarReunion(reunion) {
     .join(", ");
 
   const item = document.createElement("li");
-  item.textContent = [reunion.tema, nombres, reunion.fecha, reunion.hora, reunion.lugar, reunion.notas].filter(Boolean).join(" · ");
+  item.textContent = [
+    "Tema: " + reunion.tema,
+    "Con quién: " + nombres,
+    reunion.fecha && "Fecha: " + reunion.fecha.split("-").reverse().join("/"),
+    reunion.hora && "Hora: " + reunion.hora,
+    reunion.lugar && "Lugar: " + reunion.lugar,
+    reunion.notas && "Notas: " + reunion.notas
+  ].filter(Boolean).join("\n");
   listaReuniones.appendChild(item);
 }
 
