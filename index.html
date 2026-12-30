@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contactos</title>
   <link rel="stylesheet" href="style.css">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Agenda">
 </head>
 <body>
   <h1>Contactos</h1>
@@ -13,7 +16,7 @@
     <h2>Nuevo contacto</h2>
 
     <p>
-      <label for="nombre">Nombre *</label><br>
+      <label for="nombre">Nombre <span class="obligatorio">*</span></label><br>
       <input type="text" id="nombre" required>
     </p>
 
@@ -36,12 +39,12 @@
     <h2>Nueva reunión</h2>
 
     <p>
-      <label for="tema">Tema *</label><br>
+      <label for="tema">Tema <span class="obligatorio">*</span></label><br>
       <input type="text" id="tema" required>
     </p>
 
     <p>
-      <label for="con-quien">Con quién *</label><br>
+      <label for="con-quien">Con quién <span class="obligatorio">*</span></label><br>
       <select id="con-quien" multiple required></select>
     </p>
 
